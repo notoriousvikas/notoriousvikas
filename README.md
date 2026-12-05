@@ -30,7 +30,6 @@
 - 💻 **Passions:** Full-stack architecture, distributed systems, real-time communications, and building creative web apps.
 - 🌱 **Currently Building:**
   - **GetNotify** — A multi-channel notification system for email, SMS, and in-app messaging, with background jobs, queues, and scheduled delivery.
-  - **MediVault** — A healthcare platform focused on health information, monitoring, and location-based awareness alerts.
   - **VidyaQuest** — A gamified learning platform featuring virtual labs, subject-based maps, avatars, and progress tracking.
 - 📫 **GitHub:** [@notoriousvikas](https://github.com/notoriousvikas)
 
