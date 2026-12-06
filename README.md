@@ -1,18 +1,17 @@
+
 <div align="center">
 
 # VIKAS BABORIA 🇮🇳
 
 ⭐ **FULL-STACK WEB DEVELOPER** ⭐
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=20&amp;pause=1000&amp;color=F7DF1E&amp;center=true&amp;vCenter=true&amp;width=435&amp;lines=Full-stack+Web+Developer;Building+creative+web+apps" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Full-stack+Web+Developer;Building+creative+web+apps;Exploring+Distributed+Systems;Shipping+Cool+Things" alt="Typing SVG" />
 
-<br />
+<br/>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/DEKHO_MAGAR_PYAR_SE-yellow?style=for-the-badge&logoColor=black" alt="Dekho Magar Pyar Se" />
-  <img src="https://img.shields.io/badge/HORN_OK_PLEASE-blue?style=for-the-badge" alt="Horn OK Please" />
-  <img src="https://img.shields.io/badge/ZERO_BUGS_ALLOWED-red?style=for-the-badge" alt="Zero Bugs Allowed" />
-</p>
+<img src="https://img.shields.io/badge/DEKHO_MAGAR_PYAR_SE-yellow?style=for-the-badge&logoColor=black" alt="Dekho Magar Pyar Se" />
+<img src="https://img.shields.io/badge/HORN_OK_PLEASE-blue?style=for-the-badge" alt="Horn OK Please" />
+<img src="https://img.shields.io/badge/ZERO_BUGS_ALLOWED-red?style=for-the-badge" alt="Zero Bugs Allowed" />
 
 </div>
 
@@ -31,6 +30,7 @@
 - 🌱 **Currently Building:**
   - **GetNotify** — A multi-channel notification system for email, SMS, and in-app messaging, with background jobs, queues, and scheduled delivery.
   - **VidyaQuest** — A gamified learning platform featuring virtual labs, subject-based maps, avatars, and progress tracking.
+- 🔭 **Currently Exploring:** Scalable backend architecture, distributed systems, message queues, and system design.
 - 📫 **GitHub:** [@notoriousvikas](https://github.com/notoriousvikas)
 
 ---
@@ -60,7 +60,7 @@
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![MongoDB Atlas](https://img.shields.io/badge/MongoDB_Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![BullMQ](https://img.shields.io/badge/BullMQ-E11D48?style=for-the-badge&logo=bullmq&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-E11D48?style=for-the-badge)
 ![Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
@@ -86,10 +86,10 @@
 ## 🌐 Featured Projects
 
 | Project | Description | Stack | Live Link |
-| :--- | :--- | :--- | :--- |
+|:---|:---|:---|:---:|
 | **GetNotify** | Developer-first, multi-channel notification infrastructure with email, SMS, in-app notifications, background job processing, queues, and scheduled delivery. | `Node.js` `Express` `MongoDB` `Redis` `BullMQ` | [🚀 Live App](https://nexping.netlify.app/) |
 | **Omegle Clone** | Real-time video and text matching chat application for instant random connections. | `Socket.IO` `React` `Express` | [🚀 Live App](https://ome-x-psi.vercel.app/) |
-| **Real-Time Chat App** | College marketplace platform featuring instant communication and real-time updates. | `Socket.IO` `JavaScript` `Node.js` | [🚀 Live App](https://campux-one.vercel.app/) |
+| **Campux** | College marketplace platform featuring instant communication and real-time updates. | `Socket.IO` `JavaScript` `Node.js` | [🚀 Live App](https://campux-one.vercel.app/) |
 | **Movie Review Platform (NAC)** | Full-stack platform to discover, rate, and review movies. | `Next.js` `React` `MongoDB` `Tailwind CSS` | [🚀 Live App](https://nac2.vercel.app/) |
 
 ### ⚙️ GetNotify Infrastructure
@@ -105,11 +105,11 @@
 <div align="center">
 
 <a href="https://github.com/notoriousvikas">
-  <img src="https://github-readme-stats.vercel.app/api?username=notoriousvikas&show_icons=true&theme=radical&hide_border=true" alt="GitHub Statistics" height="180" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=notoriousvikas&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="Vikas's GitHub Stats" />
 </a>
 
 <a href="https://github.com/notoriousvikas">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=notoriousvikas&layout=compact&theme=radical&hide_border=true" alt="Most Used Languages" height="180" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=notoriousvikas&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Vikas's Top Languages" />
 </a>
 
 </div>
@@ -128,11 +128,11 @@
 
 ---
 
-## The 3AM Deploy 🌙☕
+## 🕹️ The 3AM Deploy 🌙☕
 
 <div align="center">
 
-<p>Every commit is ammunition. Defend the repo! 🚀</p>
+**Every commit is ammunition. Defend the repo! 🚀**
 
 <picture>
   <source
@@ -160,7 +160,10 @@
 
 <sub>Designed & Developed by <b>Vikas Baboria</b> 🚀</sub>
 
+<br/>
 
-
+<a href="https://github.com/notoriousvikas">
+  <img src="https://img.shields.io/badge/Follow%20Me-GitHub-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />
+</a>
 
 </div>
