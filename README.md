@@ -100,20 +100,18 @@
 
 ---
 
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
 <a href="https://github.com/notoriousvikas">
-<div align="center">
+  <img height="180" src="https://github-stats-extended.vercel.app/api?username=notoriousvikas&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="GitHub Statistics" />
+</a>
 
-[![GitHub Profile](https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github)](https://github.com/notoriousvikas)
-
-[![Public Repositories](https://img.shields.io/badge/Public_Repositories-View-blue?style=for-the-badge&logo=github)](https://github.com/notoriousvikas?tab=repositories)
-
-
-
-</div>
+<a href="https://github.com/notoriousvikas">
+  <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=notoriousvikas&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Top Languages" />
+</a>
 
 </div>
 
@@ -128,6 +126,7 @@
 </a>
 
 </div>
+
 
 ---
 
