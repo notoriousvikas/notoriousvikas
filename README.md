@@ -105,12 +105,15 @@
 <div align="center">
 
 <a href="https://github.com/notoriousvikas">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=notoriousvikas&show_icons=true&theme=radical&hide_border=true&include_all_commits=true" alt="Vikas's GitHub Stats" />
-</a>
+<div align="center">
 
-<a href="https://github.com/notoriousvikas">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=notoriousvikas&layout=compact&theme=radical&hide_border=true&langs_count=8" alt="Vikas's Top Languages" />
-</a>
+[![GitHub Profile](https://img.shields.io/badge/GitHub-Visit_Profile-181717?style=for-the-badge&logo=github)](https://github.com/notoriousvikas)
+
+[![Public Repositories](https://img.shields.io/badge/Public_Repositories-View-blue?style=for-the-badge&logo=github)](https://github.com/notoriousvikas?tab=repositories)
+
+
+
+</div>
 
 </div>
 
