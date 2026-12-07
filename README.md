@@ -3,9 +3,9 @@
 
 # VIKAS BABORIA 🇮🇳
 
-⭐ **FULL-STACK WEB DEVELOPER** ⭐
+⭐ **MERN-STACK WEB DEVELOPER** ⭐
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=Full-stack+Web+Developer;Building+creative+web+apps;Exploring+Distributed+Systems;Shipping+Cool+Things" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=F7DF1E&center=true&vCenter=true&width=435&lines=MERN-stack+Web+Developer;Building+creative+web+apps;Exploring+Distributed+Systems;Shipping+Cool+Things" alt="Typing SVG" />
 
 <br/>
 
