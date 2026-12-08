@@ -30,7 +30,7 @@
 - 🌱 **Currently Building:**
   - **GetNotify** — A multi-channel notification system for email, SMS, and in-app messaging, with background jobs, queues, and scheduled delivery.
   - **VidyaQuest** — A gamified learning platform featuring virtual labs, subject-based maps, avatars, and progress tracking.
-- 🔭 **Currently Exploring:** Scalable backend architecture, distributed systems, message queues, and system design.
+- 🔭 **Currently Exploring:** Scalable backend architecture, gen ai, rag, llm, distributed systems, message queues, and system design.
 - 📫 **GitHub:** [@notoriousvikas](https://github.com/notoriousvikas)
 
 ---
