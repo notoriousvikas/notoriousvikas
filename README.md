@@ -26,7 +26,7 @@
 ## 🚀 About Me
 
 - 🎓 **Education:** 3rd Year Computer Science & Engineering (CSE) Student.
-- 💻 **Passions:** Full-stack architecture, distributed systems, real-time communications, and building creative web apps.
+- 💻 **Passions:** Full-stack architecture, distributed systems, real-time communications,llm, gen ai, and building creative web apps.
 - 🌱 **Currently Building:**
   - **GetNotify** — A multi-channel notification system for email, SMS, and in-app messaging, with background jobs, queues, and scheduled delivery.
   - **VidyaQuest** — A gamified learning platform featuring virtual labs, subject-based maps, avatars, and progress tracking.
