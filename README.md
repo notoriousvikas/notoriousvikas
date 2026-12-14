@@ -28,53 +28,51 @@
 
 
 ---
-
 🛠️ Tech Stack & Skills
 
 🌐 Languages & Core
 
-HTML5
-CSS3
-JavaScript
-Python
-Java
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,java&theme=dark" />
+</p>🎨 Frontend & Styling
 
-🎨 Frontend & Styling
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind&theme=dark" />
+</p>⚙️ Backend, APIs & Databases
 
-React
-Next.js
-Tailwind CSS
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,fastify,mongodb,redis,elasticsearch&theme=dark" />
+  <br/>
+  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/BullMQ-E34F26?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+</p>🤖 AI, LLM & Generative AI
 
-⚙️ Backend, APIs & Databases
+<p align="left">
+  <img src="https://img.shields.io/badge/Generative%20AI-8E44AD?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/LLMs-412991?style=for-the-badge&logo=openai&logoColor=white" />
+  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Vector%20Search-00A6A6?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Groq-F55036?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logoColor=white" />
+  <img src="https://img.shields.io/badge/Chatbots-0078D4?style=for-the-badge&logoColor=white" />
+</p>🔌 Real-Time Communication
 
-Node.js
-Express.js
-REST API
-Postman
-MongoDB
-MongoDB Atlas
-Redis
-BullMQ
-Kafka
-Apache
-Elasticsearch
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=socketio&theme=dark" />
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" />
+</p>🚀 DevOps, Tools & Deployment
 
-🔌 Real-Time Communication
-
-Socket.IO
-WebSockets
-WebRTC
-
-🚀 Tools & Deployment
-
-Git
-GitHub
-Vercel
-Netlify
-Render
-Northflank
-Railway
-
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,docker,vercel,netlify&theme=dark" />
+  <br/>
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black" />
+  <img src="https://img.shields.io/badge/Railway-0B0D0E?style=for-the-badge&logo=railway&logoColor=white" />
+  <img src="https://img.shields.io/badge/Northflank-00A3E0?style=for-the-badge&logoColor=white" />
+</p>
 
 ---
 
@@ -141,4 +139,4 @@ Movie Review Platform (NAC)	Full-stack platform to discover, rate, and review mo
 <br/>  <a href="https://github.com/notoriousvikas">  
   <img src="https://img.shields.io/badge/Follow%20Me-GitHub-181717?style=for-the-badge&logo=github" alt="Follow on GitHub" />  
 </a>  </div>  
- Make it more stylist and the stats are not actually updating fix it 
+
