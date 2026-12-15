@@ -41,9 +41,9 @@
 </p>⚙️ Backend, APIs & Databases
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,fastify,mongodb,redis,elasticsearch&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis,elasticsearch&theme=dark" />
   <br/>
-  <img src="https://img.shields.io/badge/REST%20APIs-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
+  <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" />
   <img src="https://img.shields.io/badge/MongoDB%20Atlas-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
   <img src="https://img.shields.io/badge/BullMQ-E34F26?style=for-the-badge&logoColor=white" />
   <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white" />
