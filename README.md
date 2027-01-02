@@ -128,15 +128,15 @@
   <picture>
     <source
       media="(prefers-color-scheme: dark)"
-      srcset="https://raw.githubusercontent.com/notoriousvikas/notoriousvikas/output/tank-invaders-dark.svg"
+      srcset="https://raw.githubusercontent.com/notoriousvikas/notoriousvikas/output/galaga-contribution-graph-dark.svg"
     />
     <source
       media="(prefers-color-scheme: light)"
-      srcset="https://raw.githubusercontent.com/notoriousvikas/notoriousvikas/output/tank-invaders.svg"
+      srcset="https://raw.githubusercontent.com/notoriousvikas/notoriousvikas/output/galaga-contribution-graph.svg"
     />
     <img
-      alt="GitHub Tank Invaders"
-      src="https://raw.githubusercontent.com/notoriousvikas/notoriousvikas/output/tank-invaders.svg"
+      alt="GitHub Galaga Contribution Graph"
+      src="https://raw.githubusercontent.com/notoriousvikas/notoriousvikas/output/galaga-contribution-graph.svg"
       width="100%"
     />
   </picture>
